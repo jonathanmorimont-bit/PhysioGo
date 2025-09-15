@@ -1,0 +1,21 @@
+:root{
+  --teal: #6ed3c0; /* vert d'eau */
+  --bordeaux: #7b1f2b;
+  --bg: #f3f4f6;
+  --card: #ffffff;
+  --muted: #6b7280;
+}
+body{font-family: Inter, system-ui, Arial, sans-serif;background:var(--bg);color:#111;margin:0;padding:0;}
+.container{max-width:1100px;margin:0 auto;padding:24px;}
+.nav{display:flex;gap:12px;justify-content:center;background:var(--card);padding:12px;position:sticky;top:0;z-index:10;box-shadow:0 2px 6px rgba(0,0,0,0.06);}
+button{background:transparent;border:1px solid #ddd;padding:8px 12px;border-radius:6px;cursor:pointer;}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;}
+.logo-badge{background:var(--teal);color:white;padding:6px 8px;border-radius:6px;}
+.card{background:var(--card);padding:16px;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.04);}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;}
+.range{width:100%;}
+.small{color:var(--muted);font-size:13px;}
+.badge{display:flex;flex-direction:column;align-items:center;padding:12px;border-radius:8px;border:1px dashed #e5e7eb;}
+video, img{width:100%;border-radius:6px;}
+.primary{background:var(--teal);color:#fff;border:none;}
+.secondary{background:var(--bordeaux);color:#fff;border:none;}
