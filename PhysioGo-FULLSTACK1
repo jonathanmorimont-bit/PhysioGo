@@ -1,0 +1,41 @@
+physiogo-fullstack/
+│
+├── server/
+│   ├── models/
+│   │   ├── User.js
+│   │   └── Program.js
+│   ├── routes/
+│   │   ├── auth.js
+│   │   ├── programs.js
+│   │   └── payments.js
+│   ├── controllers/
+│   │   ├── authController.js
+│   │   ├── programController.js
+│   │   └── paymentController.js
+│   ├── server.js
+│   ├── package.json
+│   └── .env.example
+│
+├── client/
+│   ├── public/
+│   │   ├── index.html
+│   │   └── favicon.ico
+│   ├── src/
+│   │   ├── components/
+│   │   │   ├── Logo.js
+│   │   │   ├── Navbar.js
+│   │   │   ├── ProgramCard.js
+│   │   │   └── VideoPlayer.js
+│   │   ├── pages/
+│   │   │   ├── Landing.js
+│   │   │   ├── Pricing.js
+│   │   │   ├── Programs.js
+│   │   │   ├── Library.js
+│   │   │   ├── Login.js
+│   │   │   └── Register.js
+│   │   ├── App.js
+│   │   └── index.js
+│   ├── package.json
+│   └── tailwind.config.js
+│
+└── README.md
